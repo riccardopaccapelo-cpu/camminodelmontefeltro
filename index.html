@@ -213,9 +213,10 @@ h3{font-size:1.35rem;margin-bottom:.5rem}
 .passo{counter-increment:p;padding-top:1rem;border-top:2px solid var(--ambra)}
 .passo::before{
   content:counter(p);font-family:'Special Elite',Georgia,serif;font-size:1.3rem;
-  color:var(--ambra);display:block;margin-bottom:.4rem;
+  color:var(--ambra);display:inline-block;margin-right:.6rem;
 }
-.passo h3{font-size:1.15rem;font-family:'Archivo',sans-serif;font-weight:600;margin-bottom:.4rem}
+.passo h3{display:inline;font-size:1.15rem;font-family:'Archivo',sans-serif;font-weight:600}
+.passo h3+p{margin-top:.5rem}
 .passo p{font-size:.95rem;color:var(--pietra)}
 .passo p+p{margin-top:.5rem}
 .passo a{color:var(--ambra);font-weight:600}
