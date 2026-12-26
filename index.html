@@ -129,6 +129,23 @@ a{color:inherit}
 .intro-tappe p+p{margin-top:.9rem}
 @media(min-width:1200px){.hero p{max-width:none;white-space:nowrap;font-size:1.12rem;text-shadow:0 1px 8px rgba(20,26,14,.9)}}
 .hero .azioni{margin-top:2.4rem;display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+/* coccarda "1° Cammino digitale" sull'immagine iniziale, come un timbro */
+.coccarda{
+  position:absolute;z-index:2;top:7rem;right:max(5%,24px);
+  width:132px;height:132px;border-radius:50%;
+  background:#F3E9D2;color:#7A1F2B;border:3px solid #7A1F2B;
+  outline:2px dashed #7A1F2B;outline-offset:-11px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  font-family:'Special Elite',Georgia,serif;transform:rotate(-12deg);
+  box-shadow:0 4px 18px rgba(0,0,0,.35);
+}
+.coccarda-n{font-size:2.6rem;line-height:1}
+.coccarda-t{font-size:.8rem;line-height:1.15;letter-spacing:.08em;text-transform:uppercase;margin-top:.2rem}
+@media(max-width:760px){
+  .coccarda{top:auto;bottom:3rem;right:16px;width:100px;height:100px;outline-offset:-9px}
+  .coccarda-n{font-size:2rem}
+  .coccarda-t{font-size:.62rem}
+}
 
 
 /* ---------- sezioni ---------- */
@@ -274,6 +291,7 @@ h3{font-size:1.35rem;margin-bottom:.5rem}
        delle diecimila opere d'arte salvate da Pasquale Rotondi.</p>
 
   </div>
+  <div class="coccarda" role="img" aria-label="Il primo Cammino digitale"><span class="coccarda-n">1°</span><span class="coccarda-t">Cammino<br>digitale</span></div>
   <p class="hero-credito">Illustrazione generata con IA</p>
 </header>
 
@@ -715,11 +733,11 @@ h3{font-size:1.35rem;margin-bottom:.5rem}
       <div>
         <h2>Parti da solo, cammina in compagnia</h2>
         <div class="prosa">
-          <p>Il Cammino del Montefeltro adotta un'infrastruttura interamente
-             digitale: fornisce informazioni, raccoglie i timbri, supporta
-             l'organizzazione del viandante con prenotazioni dirette nelle strutture
-             convenzionate e facilita la connessione con altri camminatori per
-             condividere i costi.</p>
+          <p>Il Cammino del Montefeltro è il primo ad adottare un'infrastruttura
+             interamente digitale, che fornisce informazioni, raccoglie i timbri,
+             supporta l'organizzazione del viandante con prenotazioni dirette nelle
+             strutture convenzionate e facilita la connessione con altri camminatori
+             per condividere i costi.</p>
           <p class="pietra">Più socialità, meno costi.</p>
         </div>
       </div>
